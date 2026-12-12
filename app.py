@@ -54,7 +54,7 @@ def get_client():
 
 @st.cache_resource(show_spinner="Pripremam bazu znanja...")
 def get_index():
-    return rag.load_or_build_index(get_client(), ROOT / "movie_data", ROOT / "index.npz")
+    return rag.load_or_build_index(get_client(), ROOT / "data", ROOT / "index.npz")
 
 
 client = get_client()

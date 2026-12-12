@@ -1,12 +1,52 @@
 [
-  {"pitanje": "Koliko dug treba biti CV?", "ocekivano": "Jedna stranica.", "izvor": "pisanje_cv.pdf"},
-  {"pitanje": "Šta je STAR metoda?", "ocekivano": "Način odgovaranja na pitanja na intervjuu: Situacija, Zadatak, Akcija, Rezultat.", "izvor": "razgovor_za_posao.pdf"},
-  {"pitanje": "Kada da pošaljem zahvalnicu poslije intervjua?", "ocekivano": "U roku od 24 sata.", "izvor": "razgovor_za_posao.pdf"},
-  {"pitanje": "Koliko projekata da stavim na GitHub?", "ocekivano": "Tri do pet urednih, dovršenih projekata; kvalitet je važniji od količine.", "izvor": "github_profil.pdf"},
-  {"pitanje": "Šta da napišem u naslov (headline) na LinkedInu?", "ocekivano": "Ne samo 'Studentica', nego npr. smjer, vještine i interese, kao 'Studentica računarstva | Python | Zainteresovana za AI'.", "izvor": "linkedin_profil.pdf"},
-  {"pitanje": "Kako se zove završni događaj programa GirlTHing AI Lab?", "ocekivano": "AI Challenge.", "izvor": "girlthing_ai_lab.pdf"},
-  {"pitanje": "Kada se otvaraju prijave za stipendije?", "ocekivano": "Za većinu stipendija na početku akademske godine, u septembru i oktobru.", "izvor": "stipendije.pdf"},
-  {"pitanje": "Koliko ranije da počnem učiti za ispit iz programiranja?", "ocekivano": "Bar dvije sedmice prije ispita.", "izvor": "ucenje_programiranja.pdf"},
-  {"pitanje": "Koliko košta upis na fakultet?", "ocekivano": "NEMA_ODGOVORA", "izvor": ""},
-  {"pitanje": "Koja je najbolja pizzerija u Tuzli?", "ocekivano": "NEMA_ODGOVORA", "izvor": ""}
+  {
+    "pitanje": "Šta uvijek vraća funkcija input() u Pythonu?",
+    "ocekivano": "Uvijek vraća tekst.",
+    "izvor": "01_python_prvi_koraci.pdf"
+  },
+  {
+    "pitanje": "Koja se naredba koristi na Ubuntuu za pokretanje fajla prvi.py u terminalu?",
+    "ocekivano": "python3 prvi.py",
+    "izvor": "01_python_prvi_koraci.pdf"
+  },
+  {
+    "pitanje": "Koja je razlika između return i print() u funkciji?",
+    "ocekivano": "return vraća rezultat pozivaocu, dok print() samo prikazuje vrijednost (a funkcija bez eksplicitnog return vraća None).",
+    "izvor": "03_funkcije_i_kolekcije.pdf"
+  },
+  {
+    "pitanje": "Šta označava indeks -1 kod liste u Pythonu?",
+    "ocekivano": "Posljednji element liste.",
+    "izvor": "03_funkcije_i_kolekcije.pdf"
+  },
+  {
+    "pitanje": "Koju grešku izaziva dijeljenje nulom u Pythonu?",
+    "ocekivano": "ZeroDivisionError",
+    "izvor": "04_ceste_greske_i_debugging.pdf"
+  },
+  {
+    "pitanje": "Kojom naredbom se paket instalira u odgovarajuće virtualno okruženje kada se javi ModuleNotFoundError?",
+    "ocekivano": "python -m pip install naziv_paketa",
+    "izvor": "04_ceste_greske_i_debugging.pdf"
+  },
+  {
+    "pitanje": "Koliko sedmica materijala obuhvata besplatni kurs CS50P s Harvarda?",
+    "ocekivano": "Deset sedmica materijala.",
+    "izvor": "05_besplatni_resursi_i_plan_ucenja.pdf"
+  },
+  {
+    "pitanje": "Šta je predviđeno za četvrtu sedmicu četverosedmičnog plana učenja u dokumentu 05_besplatni_resursi_i_plan_ucenja.pdf?",
+    "ocekivano": "Mali samostalni projekat i testiranje.",
+    "izvor": "05_besplatni_resursi_i_plan_ucenja.pdf"
+  },
+  {
+    "pitanje": "Koji je najbolji Python framework za razvoj web aplikacija?",
+    "ocekivano": "NEMA_ODGOVORA",
+    "izvor": ""
+  },
+  {
+    "pitanje": "Koje godine je objavljen Python 3.13?",
+    "ocekivano": "NEMA_ODGOVORA",
+    "izvor": ""
+  }
 ]
